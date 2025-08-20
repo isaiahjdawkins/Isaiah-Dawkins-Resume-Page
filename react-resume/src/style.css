@@ -1,0 +1,87 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f8f9fa;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  align-items: center;
+  background: white;
+  padding: 20px 30px;
+  border-bottom: 1px solid #bcbcbc;
+}
+.navbar .logo {
+  font-weight: bold;
+  margin-right: 30px;
+}
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  padding: 0;
+  margin: 0;
+}
+.navbar ul li a {
+  text-decoration: none;
+  color: black;
+  font-weight: 500;
+}
+.navbar ul li a:hover {
+  color: #007bff;
+}
+
+/* Header Panel */
+.header-panel {
+  display: flex;
+  justify-content: space-between;
+  padding: 40px;
+  background: #6c757d;
+  color: white;
+}
+.header-left {
+  max-width: 60%;
+}
+.header-right img {
+  width: 220px; 
+  height: auto;
+  border: 2px solid black;
+  border-radius: 32px;
+}
+.hover-grow:hover {
+  transform: scale(1.1);
+  transition: 0.3s ease;
+}
+
+/* Skills Panel */
+.skills-panel {
+  display: flex;
+  justify-content: space-around;
+  padding: 30px;
+}
+.column {
+  flex: 1;
+  margin: 10px;
+  padding: 20px;
+  border: 2px solid #ccc;
+  border-radius: 5px;
+}
+.column ul {
+  padding-left: 20px;
+}
+.hover-bg:hover {
+  background: #e9ecef;
+  transition: 0.3s;
+}
+
+/* Advice Panel */
+.advice-panel {
+  text-align: center;
+  padding: 20px;
+  background: #f1f1f1;
+  margin-top: 20px;
+}
+.page {
+  padding: 40px;
+}
